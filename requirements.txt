@@ -1,0 +1,6 @@
+requests>=2.31
+fake-useragent>=1.4
+beautifulsoup4>=4.12
+
+# Optional: nur für JavaScript-Rendering (--render-js) benötigt
+playwright>=1.40
